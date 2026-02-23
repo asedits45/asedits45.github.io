@@ -5,54 +5,169 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AS Edits | प्रीमियम वेडिंग सिनेमॅटोग्राफी</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<!-- Marathi Font -->
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins', sans-serif;
+background:#0c0c0c;
+color:white;
+text-align:center;
+scroll-behavior:smooth;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+background:url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc') center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+position:relative;
+}
+
+.hero::after{
+content:"";
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.75);
+top:0;
+left:0;
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+}
+
+.hero h1{
+font-family:'Noto Serif Devanagari', serif;
+font-size:65px;
+color:#D4AF37;
+letter-spacing:2px;
+}
+
+.hero p{
+margin:20px 0;
+font-size:20px;
+}
+
+.btn{
+background:#D4AF37;
+color:black;
+padding:14px 35px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+.btn:hover{
+background:white;
+}
+
+/* SECTION */
+section{
+padding:80px 20px;
+}
+
+h2{
+font-family:'Noto Serif Devanagari', serif;
+color:#D4AF37;
+margin-bottom:20px;
+font-size:36px;
+}
+
+.gallery-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+max-width:1100px;
+margin:auto;
+}
+
+.gallery-grid img{
+width:100%;
+border-radius:12px;
+transition:0.4s;
+}
+
+.gallery-grid img:hover{
+transform:scale(1.05);
+}
+
+.contact{
+background:#111;
+}
+
+footer{
+background:black;
+padding:20px;
+font-size:14px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:12px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+}
+
+</style>
 </head>
 
 <body>
 
-<!-- HERO -->
 <section class="hero">
-    <div class="overlay"></div>
-    <div class="hero-content">
-        <h1>AS Edits</h1>
-        <p>प्रीमियम वेडिंग सिनेमॅटोग्राफी आणि एडिटिंग</p>
-        <a href="https://wa.me/918956818147" class="btn">आत्ताच बुक करा</a>
-    </div>
+<div class="hero-content">
+<h1>AS Edits</h1>
+<p>प्रीमियम वेडिंग सिनेमॅटोग्राफी आणि एडिटिंग</p>
+<a href="https://wa.me/918956818147" class="btn">आत्ताच बुक करा</a>
+</div>
 </section>
 
-<!-- ABOUT -->
-<section class="about">
-    <h2>तुमच्या खास क्षणांना देतो सिनेमॅटिक रूप</h2>
-    <p>
-        तुमच्या लग्नातील प्रत्येक भावनिक क्षण आम्ही सुंदर आणि लक्झरी स्टाईलमध्ये साकारतो.
-        प्रत्येक फ्रेममध्ये भावना, गुणवत्ता आणि प्रीमियम टच.
-    </p>
+<section>
+<h2>तुमच्या खास क्षणांना देतो सिनेमॅटिक रूप</h2>
+<p>
+तुमच्या लग्नातील प्रत्येक भावनिक क्षण आम्ही सुंदर आणि लक्झरी स्टाईलमध्ये साकारतो.
+प्रत्येक फ्रेममध्ये गुणवत्ता आणि प्रीमियम टच.
+</p>
 </section>
 
-<!-- GALLERY -->
-<section class="gallery">
-    <h2>आमचे काम</h2>
-    <div class="gallery-grid">
-        <img src="https://images.unsplash.com/photo-1519741497674-611481863552" alt="">
-        <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486" alt="">
-        <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91" alt="">
-        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc" alt="">
-    </div>
+<section>
+<h2>आमचे काम</h2>
+<div class="gallery-grid">
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552">
+<img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486">
+<img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91">
+<img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc">
+</div>
 </section>
 
-<!-- CONTACT -->
 <section class="contact">
-    <h2>चला तुमचा खास दिवस अविस्मरणीय बनवूया</h2>
-    <p>मर्यादित बुकिंग उपलब्ध. तुमची तारीख आजच निश्चित करा.</p>
-    <a href="https://www.instagram.com/asedits4518" target="_blank" class="insta-btn">इंस्टाग्राम फॉलो करा</a>
+<h2>चला तुमचा खास दिवस अविस्मरणीय बनवूया</h2>
+<p>मर्यादित बुकिंग उपलब्ध. तुमची तारीख आजच निश्चित करा.</p>
 </section>
 
 <footer>
-    © 2026 AS Edits | सर्व हक्क राखीव
+© 2026 AS Edits | सर्व हक्क राखीव
 </footer>
 
-<a href="https://wa.me/918956818147" class="whatsapp" target="_blank">Chat</a>
+<a href="https://wa.me/918956818147" class="whatsapp">WhatsApp</a>
 
 </body>
 </html>
